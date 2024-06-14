@@ -14,7 +14,7 @@ Aqui está sendo mostrado as telas do protótipo, além de especificar cada elem
 5. **Icon:** Já diz no nome, são ícones para fácil visualização do usuário.
 6. **Container:** Basicamente tentaremos usar esse widget para entrada e saída de dados dos usuários.
 
-### Observação: As versões MVP serão implementadas nas Telas 3,4 e Home, como principal tela, inicial.
+**Observação: As versões MVP serão implementadas nas Telas 3,4 e Home, como principal tela, inicial.**
 > ***
 
 # Navegação entre Telas
@@ -154,5 +154,5 @@ margin: const EdgeInsets.only(
       ),```
 ```
 > ***
-### Vale lembrar que esses códigos são apenas exemplos de como podem ser usados, e não necessariamente estão dispostos assim no projeto. Utilizamos os códigos como meio norteador para desenvolver todo o projeto, adicionando os elementos de acordo com o layout proposto nos protótipos.
+ **Vale lembrar que esses códigos são apenas exemplos de como podem ser usados, e não necessariamente estão dispostos assim no projeto. Utilizamos os códigos como meio norteador para desenvolver todo o projeto, adicionando os elementos de acordo com o layout proposto nos protótipos.**
 > ***
