@@ -2,7 +2,8 @@
 - Renan Mitsuru Nishitani Souza
 - Pedro Pequini Santos
 
-https://github.com/Renan-Nishitani/App-UNI2DAY/assets/166873368/cdc692ee-7d93-4c76-b644-7480d1f180af
+https://github.com/Renan-Nishitani/App/assets/128433117/d18d7d95-9115-4bbe-9af1-11ac9a807488
+
 > ***
 
 # Vídeo 2° Bimestre
