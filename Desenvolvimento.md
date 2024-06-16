@@ -9,6 +9,11 @@ https://github.com/Renan-Nishitani/App/assets/128433117/d18d7d95-9115-4bbe-9af1-
 # Vídeo 2° Bimestre
 - Renan Mitsuru Nishitani Souza
 - Matheus Kevin dos Santos
+
+
+https://github.com/Renan-Nishitani/App/assets/166873368/13d43e7d-9816-4cc1-8143-5e15e20ba8e1
+
+
 > ***
 
 ### Descrição 1° Bimestre  
