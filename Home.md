@@ -1,2 +1,5 @@
 # Bem Vindo(a) ao Aplicativo UNI2Day!
-![Mockup](https://github.com/Renan-Nishitani/App/blob/main/home.png) ![Mockup](https://github.com/Renan-Nishitani/App/blob/main/login (2).png) ![Mockup](https://github.com/Renan-Nishitani/App/blob/main/cadastro.png) ![Mockup](https://github.com/Renan-Nishitani/App/blob/main/main.png)
+O aplicativo, em síntese, auxilia o usuário a se informar sobre **instituições de ensino superior** que deseja conhecer, sabendo as principais informações sobre cada uma. A aplicação conta com 4 faculdades iniciais que se destacam em São Paulo, são elas: **USP, PUC, Mackenzie e Vunesp**. Todas tradicionais e que **contribuem cientificamente** todos os anos para o Brasil. O objetivo é **estimular** cada pessoa que acabar acessando nosso projeto á ingressar nas universidades de ensino superior, ainda que, não sejam as indicadas, já que são apenas um norte para as pessoas conheçam e se informem sobre** graduações**, doutorados, entre outros. Espero que você tenha uma ótima experiência!
+> ***
+![Mockup](https://github.com/Renan-Nishitani/App/blob/main/home.png) ![Mockup](https://github.com/Renan-Nishitani/App/blob/main/login%20(2).png) ![Mockup](https://github.com/Renan-Nishitani/App/blob/main/cadastro.png) ![Mockup](https://github.com/Renan-Nishitani/App/blob/main/main.png)
+> ***
