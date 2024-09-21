@@ -41,3 +41,7 @@ https://github.com/user-attachments/assets/037c061e-07e7-4138-b09c-ca9ed3349fab
 > ***
 
 ### Descrição 3° Bimestre
+1. A partir do que já tinha sido realizado, decidimos retirar a parte de comentários por conta de banco e etc.
+2. Mudamos as fotos iniciais das faculdades, pra ficarem todas enquadradas.
+3. Adicionamos dentro da aba das faculdades foto do campus e também botões redirecionáveis para site, onde exemplos são localização e site.
+4. Adicionamos um botão "Cursos" que direciona para uma outra aba onde tem principais cursos da faculdade, que ao ser clicado vai ser redirecionado para o site da faculdade falando sobre o curso, fazendo com que o usuário tire suas dúvidas.
