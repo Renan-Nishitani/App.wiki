@@ -16,6 +16,12 @@ https://github.com/Renan-Nishitani/App/assets/166873368/13d43e7d-9816-4cc1-8143-
 
 > ***
 
+# Video 3° Bimestre
+- Renan Mitsuru Nishitani Souza
+- Matheus Kevin dos Santos
+
+ 
+
 ### Descrição 1° Bimestre  
 
 1. Até o momento, foi criado três telas, com elas sendo, Home, Tela 3 e Tela 4.   
