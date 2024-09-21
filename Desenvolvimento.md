@@ -22,6 +22,10 @@ https://github.com/Renan-Nishitani/App/assets/166873368/13d43e7d-9816-4cc1-8143-
 
  
 
+https://github.com/user-attachments/assets/037c061e-07e7-4138-b09c-ca9ed3349fab
+
+
+
 ### Descrição 1° Bimestre  
 
 1. Até o momento, foi criado três telas, com elas sendo, Home, Tela 3 e Tela 4.   
@@ -35,3 +39,5 @@ https://github.com/Renan-Nishitani/App/assets/166873368/13d43e7d-9816-4cc1-8143-
 2. A navegação entre telas ganhou novos contornos, antes iniciando na tela "Main" (tela das faculdades), agora inicia pela tela Home, em que se destrincham os dados. De qualquer tela é possível voltar ao início e para a Home, mantendo a navegação limpa e organizada.
 3. A tela da USP, foi finalizada em relação ao conteúdo, faltando apenas funções secundárias.
 > ***
+
+### Descrição 3° Bimestre
